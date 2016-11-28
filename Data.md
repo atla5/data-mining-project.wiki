@@ -2,24 +2,28 @@
 
 ### Introduction ###
 
-|id |name|type|description|
-|:--|:---|:---|:----------|
-|01|beer|nominal|beer name|
-|02|brewery|nominal|brewery name|
-|03|location_state|nominal|state of origin (50)|
-|04|location_region|nominal|region of origin (6)|
-|05|stlye_12|nominal|mid-level, curated specification of beer styles (12)| 
-|06|style_05|nominal|high-level, curated generic specification (50)|
-|07|size|_nominal_|16 oz. or 12 oz. can (2)|
-|08|ABV|rational|percentage alcohol by volume (2.7-12.8|
-|09|IBU|rational|international bitterness unit (4-138)|
+|id |attribute|type|range|description|
+|:--|:---|:---|:----|:----------|
+|01|beer|nominal|1000|beer name|
+|02|brewery|nominal|551|brewery name|
+|03|location_state|nominal|50|state of origin|
+|04|location_region|nominal|6|region of origin|
+|05|stlye_12|nominal|12|mid-level, curated specification of beer styles| 
+|06|style_05|nominal| 5| high-level, curated generic specification|
+|07|size|_nominal_|2|16 oz. or 12 oz. can|
+|08|ABV|rational|2.7-12.8| percentage alcohol by volume|
+|09|IBU|rational|4-138|international bitterness unit|
+|10|style_100|nominal|100|raw style value|
 
 ### Biases ###
 
-The beer data is "skewed" in the sense that it only shows _craft_ beers brewed in _America_ 
-  
+The beer data is "skewed" in the sense that it only shows _craft_ beers brewed in _America_.
 
 ### Data Cleaning ###
+
+The most time intensive part of the project, data cleaning brought the size of the data set down
+  from the initial 2304 entries down to ___. Rudimentary cleaning was done to remove entries without
+  IBU or ABV values. 
 
 #### Beer Style ####
 
@@ -41,7 +45,11 @@ Complications included:
 
 #### Location ####
 
-Some states or regions can become well known for a particular
+Some states or regions can become well known for a particular style of beer (e.g. Michigan and it's 
+  Stouts [Craft Beer Anonymous [ep 161](http://www.craftbeeranonymous.com/?p=161), or a particular 
+  take on a single style (e.g. East vs West Coast IPAs 
+  [Craft Beer Anonymous [ep 135](http://www.craftbeeranonymous.com/?p=135)). This makes 'location' 
+  a possibly important factor in beer clustering.
 
 The _city_ part of the 'location' field provided in the beer data - while interesting for other 
   reasons (creating an interactive map like craftcans or preparing a roadtrip beer tour) - was 
