@@ -10,7 +10,7 @@
 |04|location_region|nominal|region of origin (6)|
 |05|stlye_12|nominal|mid-level, curated specification of beer styles (12)| 
 |06|style_05|nominal|high-level, curated generic specification (50)|
-|07|size|*nominal|16 oz. or 12 oz. can (2)|
+|07|size|_nominal_|16 oz. or 12 oz. can (2)|
 |08|ABV|rational|percentage alcohol by volume (2.7-12.8|
 |09|IBU|rational|international bitterness unit (4-138)|
 
