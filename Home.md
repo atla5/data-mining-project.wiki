@@ -25,7 +25,9 @@ I'd very much like to redo or update the analysis with richer data that includes
   measurement of the beer's color) would be very helpful in differentiating between a traditional 
   [IPA]() vs a [Black IPA]() (for example), and the [Initial]() and [Specific Gravity]() 
   (a measurement of the amount of residual sugar in the beer) would be useful to bring out the 
-  [barleywine](), [scotch ale](), and [Wee Heavy](). 
+  [barleywine](), [scotch ale](), and [Wee Heavy](), and in the creation of commonly used features 
+  such as the [BU:GU](http://www.pencilandspoon.com/2012/11/forgot-ibu-think-about-bugu.html) more useful
+  for inter-style/family clustering.
 
 ### Data Mining Process ###
 ...
