@@ -1,5 +1,3 @@
-## Data ##
-
 ### Introduction ###
 
 |id |attribute|type|range|description|
