@@ -24,8 +24,8 @@ I'd very much like to redo or update the analysis with richer data that includes
   may be more conducive to mapping. Measurements like the **Standard Reference Model (SRM)** (a 
   measurement of the beer's color) would be very helpful in differentiating between a traditional 
   IPA vs a Black IPA (for example), and the Initial and Specific Gravity (a measurement of the 
-  amount of residual sugar in the beer) would be useful to bring out the barleywine, scotch ale, and 
-  Heavy. 
+  amount of residual sugar in the beer) would be useful to bring out the [barleywine](), 
+  [scotch ale](), and [Wee Heavy](). 
 
 ### Data Mining Process ###
 ...
