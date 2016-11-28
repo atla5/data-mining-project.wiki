@@ -11,7 +11,14 @@ Titled "**Tapping into the Data**: _A Pint-by-Pint Analysis of Craft Beer Styles
 ## Introduction ##
 More information about the different steps of my process and about the data can be found in the other 
   pages of the [wiki](). More in depth and formalized writings can be found in the .pdf and .Rmd files 
-  in the `[writeups/]()` subfolder of the 'code' section. 
+  in the `writeups/` subfolder of the 'code' section. 
+
+## Precursors ##
+- On Premise Beer Data and Craft - Brewers Association [[x](https://www.brewersassociation.org/insights/importance-on-premise-craft-brewers/)]
+- [Growth of Craft Beer](https://www.brewersassociation.org/statistics/national-beer-sales-production-data/)
+- [Economic Impact](https://www.brewersassociation.org/statistics/economic-impact-data/)
+- [Google Trends - "Craft Beer"](https://www.google.com/trends/explore?date=all&q=craft%20beer)
+- [Number of Breweries](https://www.brewersassociation.org/statistics/number-of-breweries/)
 
 ## Methods ##
 
