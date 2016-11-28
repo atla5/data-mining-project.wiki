@@ -8,7 +8,7 @@ Titled "Tapping into the Data: A Pint-by-Pint Analysis of Craft Beer Styles by C
   attempt to look at the correlation of a beer's International Bitterness Unit (IBU) and Alcohol by 
   Volume (ABV) measurements to beer style, in conjunction with its state of origin.
 
-## Introduction ## 
+## Introduction ##
 More information about the different steps of my process and about the data can be found in the other 
   pages of the wiki. More in depth and formalized writings can be found in the .pdf and .Rmd files in the 
   `writeups/` subfolder of the 'code' section. 
