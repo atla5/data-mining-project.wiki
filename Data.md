@@ -30,7 +30,12 @@ The initial data set had 100 styles, which needed to be trimmed down in order to
   the results to differing amounts of classifications, it became necessary to have multiple 
   attributes for the 'style' field.
 
-After looking for various style guides online and at the complexity of the dataset (and its size), 
+After looking for various style guides online [ 
+  [BJCP Style Comparison](http://www.bjcp.org/cep/BeerStyleComparison.pdf), 
+  [BJCP Style Guide 2015](https://github.com/atla5/data-mining-project/blob/master/res/BJCP-2015-Beer-Cider-Mead-StyleChart.xlsx), 
+  [Beer Advocate](https://www.beeradvocate.com/beer/style/),
+  [Craftbeer.com](https://www.craftbeer.com/beer/beer-styles-guide),
+  [3, 4] and at the complexity of the dataset (and its size), 
   as well as considering my existing craft beer knowledge, I decided to group the styles myself 
   (eliminating the beers whose style I was unsure about). 
 
@@ -55,4 +60,6 @@ The _city_ part of the 'location' field provided in the beer data - while intere
 
 For this reason it was broken down into state (e.g. "NY", "ME", "TX") and by region, allowing the 
   algorithms a little leeway and something more to grab onto.
-   
+
+- https://www.brewersassociation.org/statistics/by-state/
+- 
