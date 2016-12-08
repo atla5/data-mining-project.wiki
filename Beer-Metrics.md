@@ -59,8 +59,4 @@ _via Brewers Friend_
 
 #### References ####
 - [Get to Know Your Alcohol (By Volume)](https://www.beeradvocate.com/articles/518/)
-
-
-## Unmeasured ##
-
-One of the premier complications 
+- [Average ABV per Beer Style](http://scottjanish.com/average-abv-across-all-beer-styles/)
